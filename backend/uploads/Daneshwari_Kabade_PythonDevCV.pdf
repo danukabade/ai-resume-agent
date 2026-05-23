@@ -1,0 +1,922 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 12 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 13 0 R 14 0 R 15 0 R ]
+>>
+endobj
+5 0 obj
+<<
+/Length 6751
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 58.8 726 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 138.77 0 Td (DANESHWARI KABADE) Tj T* -138.77 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 712 cm
+q
+BT 1 0 0 1 0 3 Tm 101.0235 0 Td 12 TL /F1 9 Tf 0 0 0 rg (Vijayapura, Karnataka, India \177 +91 8296459181 \177 ) Tj .066667 .333333 .8 rg (danu.kbd3733@gmail.com) Tj T* -101.0235 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 699 cm
+q
+BT 1 0 0 1 0 3 Tm 132.3165 0 Td 12 TL /F1 9 Tf .066667 .333333 .8 rg (linkedin.com/in/daneshwarikabade) Tj 0 0 0 rg ( \177 ) Tj .066667 .333333 .8 rg (github.com/danukabade) Tj T* -132.3165 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 692 cm
+Q
+q
+1 0 0 1 58.8 668 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 665.2 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 597.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (Python Developer with hands-on experience building scalable backend systems, RESTful APIs, and AI/ML-powered) Tj T* (applications. Proficient in Python, Django, FastAPI, and LangChain with strong expertise in object-oriented programming,) Tj T* (database design, and API development. Experienced in developing end-to-end Python solutions \227 from data processing) Tj T* (pipelines and machine learning models to production-ready web applications. Seeking a Python Developer role to build robust,) Tj T* (scalable, and high-performance backend systems.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 573.2 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 570.4 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 554.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Languages:) Tj /F1 9 Tf ( Python) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 539.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Frameworks:) Tj /F1 9 Tf ( FastAPI, Django, Flask) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 524.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Backend:) Tj /F1 9 Tf ( REST APIs, API Design, MVC Architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 509.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Databases:) Tj /F1 9 Tf ( MySQL, SQLite, FAISS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 494.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (AI / ML:) Tj /F1 9 Tf ( LangChain, Ollama, NLP, Scikit-learn, Pandas, NumPy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 479.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Tools:) Tj /F1 9 Tf ( Git, GitHub, Docker, VS Code, Jupyter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 464.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Core:) Tj /F1 9 Tf ( OOP, DSA, System Design Basics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 440.4 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (INTERNSHIP EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 437.6 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 420.6 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Machine Learning Intern \227 TechFortune) Tj T* ET
+Q
+Q
+q
+1 0 0 1 428.4 2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 9 Tf 13 TL 4.941 0 Td (Aug 2023 \226 Oct 2023) Tj T* -4.941 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 58.8 393.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Developed a Heart Disease Prediction model in Python using Logistic Regression \(Pandas, NumPy, Scikit-learn\), achieving) Tj T* 8 0 Td (high classification accuracy on patient health data across 500+ records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 365.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Engineered 8+ features from patient attributes using Python data processing pipelines \227 blood pressure, sugar levels, BMI,) Tj T* 8 0 Td (and smoking habits \227 to implement binary risk classification, reducing misclassification rate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 337.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Implemented and deployed a Python-based binary classification model to classify patients as high-risk or low-risk for heart) Tj T* 8 0 Td (disease, improving clinical decision-making efficiency.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 313.6 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 310.8 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 294.8 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (AI Resume Analyzer with ATS Scoring) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, FastAPI, LangChain, Ollama, FAISS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 266.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Built a Python-based AI-powered resume analysis system using FastAPI that extracts resume content and compares it with) Tj T* 8 0 Td (job descriptions to generate ATS scores with high keyword match accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 238.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Integrated Ollama LLM via LangChain in Python to analyze resume text and generate targeted resume improvement) Tj T* 8 0 Td (suggestions, significantly reducing manual review time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 210.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Implemented FAISS vector similarity search in Python to perform semantic matching between resume skills and job) Tj T* 8 0 Td (requirements with high relevance accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 182.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Designed a modular Python AI workflow orchestrating resume parsing, LLM-based skill extraction, vector similarity search,) Tj T* 8 0 Td (and ATS scoring through a FastAPI backend.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 176.8 cm
+Q
+q
+1 0 0 1 58.8 163.8 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (An Enhanced U-Net Model for Efficient Pomegranate Fruit Segmentation) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, TensorFlow, OpenCV, Slicer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 135.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Developed a Python-based enhanced U-Net deep learning model with high segmentation accuracy for pomegranate) Tj T* 8 0 Td (fruit disease detection from real-world images.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 107.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Leveraged Python image processing libraries \(OpenCV, TensorFlow\) to assess fruit quality, detect infections, and classify) Tj T* 8 0 Td (diseases across 5+ categories, enabling precise disease identification for agricultural applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 79.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Utilized Python scripting with Slicer software to manually segment 300+ training images, creating accurate datasets that) Tj T* 8 0 Td (improved model performance and reliability.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 5458
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 58.8 746 cm
+Q
+q
+1 0 0 1 58.8 733 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (MealMate \226 Online Food Ordering Web Application) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, Django, JavaScript, SQLite, HTML/CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 705 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Developed a full-stack web application in Python \(Django\) with SQLite, implementing 6+ core features including user) Tj T* 8 0 Td (authentication, restaurant listing, menu management, cart, and order processing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 677 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Designed and implemented RESTful CRUD APIs using Django models, views, and URL routing across 10+ endpoints,) Tj T* 8 0 Td (following MVC architecture and Python software development best practices.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 649 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Built scalable backend logic with Python Django ORM and ensured application reliability through modular coding, version) Tj T* 8 0 Td (control with Git, and thorough unit testing and debugging.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 643 cm
+Q
+q
+1 0 0 1 58.8 630 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (TaskBuddy \226 To-Do List Web App) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (React.js, JavaScript, localStorage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 602 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Developed a responsive task management web app using React.js to perform CRUD operations \(Create, Read, Update,) Tj T* 8 0 Td (Delete\) for daily tasks, supporting 4+ task categories.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 587 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Implemented category-wise progress tracking with a clean and user-friendly UI, improving task completion visibility.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 572 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Utilized localStorage for persistent data storage, ensuring all tasks remain saved across page reloads and browser sessions.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 566 cm
+Q
+q
+1 0 0 1 58.8 553 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Voice Search Wikipedia) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, SpeechRecognition, Pyttsx3, Wikipedia API) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 525 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Built a Python voice-enabled Wikipedia search application integrating SpeechRecognition for voice input, Pyttsx3 for) Tj T* 8 0 Td (text-to-speech output, and the Wikipedia API, significantly reducing search time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 497 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Streamlined user experience by optimising Python speech-to-text processing accuracy and integrating seamless) Tj T* 8 0 Td (voice interaction for quick and intuitive information retrieval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 473 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 470.2 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 453.2 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (B.E. in Computer Science) Tj T* ET
+Q
+Q
+q
+1 0 0 1 482.4 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 9 Tf 13 TL 15.984 0 Td (2024) Tj T* -15.984 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 58.8 440.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (BLDEA College of Engineering and Technology, Vijayapura \177 CGPA: 7.82 / 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 422.2 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (12th \(PUC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 482.4 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 9 Tf 13 TL 15.984 0 Td (2020) Tj T* -15.984 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 58.8 409.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (B.D.E Society Girls P U College, Vijayapura \177 Percentage: 82%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 391.2 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (10th \(SSLC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 482.4 1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 9 Tf 13 TL 15.984 0 Td (2018) Tj T* -15.984 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 58.8 378.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (B.D.E Society Girls High School, Vijayapura \177 Percentage: 92%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 354.2 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 351.4 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 335.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 9 Tf 13 TL -8 0 Td (\177 HackerRank \226 Problem Solving \(Intermediate\)) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 320.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 9 Tf 13 TL -8 0 Td (\177 HackerRank \226 Python \(Intermediate\)) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 305.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 4 Tm /F1 9 Tf 13 TL -8 0 Td (\177 HackerRank \226 SQL \(Intermediate\)) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 281.4 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (SOFT SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 278.6 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 249.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (Problem-Solving \177 Team Collaboration \177 Adaptability \177 Communication \177 Time Management \177 Leadership \177 Self-Motivation \177) Tj T* (Attention to Detail) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+12 0 obj
+<<
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072danu\056kbd3733\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 356.9955 713.2 464.1765 724 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057daneshwarikabade)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 191.1165 700.2 328.6725 711 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057danukabade)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 336.8265 700.2 432.8835 711 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Length 6733
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 58.8 726 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 138.77 0 Td (DANESHWARI KABADE) Tj T* -138.77 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 712 cm
+q
+BT 1 0 0 1 0 3 Tm 101.0235 0 Td 12 TL /F1 9 Tf 0 0 0 rg (Vijayapura, Karnataka, India \177 +91 8296459181 \177 ) Tj .066667 .333333 .8 rg (danu.kbd3733@gmail.com) Tj T* -101.0235 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 699 cm
+q
+BT 1 0 0 1 0 3 Tm 132.3165 0 Td 12 TL /F1 9 Tf .066667 .333333 .8 rg (linkedin.com/in/daneshwarikabade) Tj 0 0 0 rg ( \177 ) Tj .066667 .333333 .8 rg (github.com/danukabade) Tj T* -132.3165 0 Td ET
+Q
+Q
+q
+1 0 0 1 58.8 692 cm
+Q
+q
+1 0 0 1 58.8 668 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 665.2 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 597.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (Python Developer with hands-on experience building scalable backend systems, RESTful APIs, and AI/ML-powered) Tj T* (applications. Proficient in Python, Django, FastAPI, and LangChain with strong expertise in object-oriented programming,) Tj T* (database design, and API development. Experienced in developing end-to-end Python solutions \227 from data processing) Tj T* (pipelines and machine learning models to production-ready web applications. Seeking a Python Developer role to build robust,) Tj T* (scalable, and high-performance backend systems.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 573.2 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 570.4 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 554.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Languages:) Tj /F1 9 Tf ( Python) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 539.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Frameworks:) Tj /F1 9 Tf ( FastAPI, Django, Flask) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 524.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Backend:) Tj /F1 9 Tf ( REST APIs, API Design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 509.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Databases:) Tj /F1 9 Tf ( MySQL, SQLite, FAISS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 494.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (AI / ML:) Tj /F1 9 Tf ( LangChain, Ollama, NLP, Scikit-learn, Pandas, NumPy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 479.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Tools:) Tj /F1 9 Tf ( Git, GitHub, Docker, VS Code, Jupyter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 464.4 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (Core:) Tj /F1 9 Tf ( OOP, DSA, System Design Basics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 440.4 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (INTERNSHIP EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 437.6 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 420.6 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Machine Learning Intern \227 TechFortune) Tj T* ET
+Q
+Q
+q
+1 0 0 1 428.4 2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F3 9 Tf 13 TL 4.941 0 Td (Aug 2023 \226 Oct 2023) Tj T* -4.941 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 58.8 393.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Developed a Heart Disease Prediction model in Python using Logistic Regression \(Pandas, NumPy, Scikit-learn\), achieving) Tj T* 8 0 Td (high classification accuracy on patient health data across 500+ records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 365.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Engineered 8+ features from patient attributes using Python data processing pipelines \227 blood pressure, sugar levels, BMI,) Tj T* 8 0 Td (and smoking habits \227 to implement binary risk classification, reducing misclassification rate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 337.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Implemented and deployed a Python-based binary classification model to classify patients as high-risk or low-risk for heart) Tj T* 8 0 Td (disease, improving clinical decision-making efficiency.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 313.6 cm
+q
+.180392 .454902 .709804 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 310.8 cm
+q
+.8 w
+1 J
+.180392 .454902 .709804 RG
+n 0 0 m 506.4 0 l S
+Q
+Q
+q
+1 0 0 1 58.8 294.8 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (AI Resume Analyzer with ATS Scoring) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, FastAPI, LangChain, Ollama, FAISS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 266.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Built a Python-based AI-powered resume analysis system using FastAPI that extracts resume content and compares it with) Tj T* 8 0 Td (job descriptions to generate ATS scores with high keyword match accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 238.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Integrated Ollama LLM via LangChain in Python to analyze resume text and generate targeted resume improvement) Tj T* 8 0 Td (suggestions, significantly reducing manual review time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 210.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Implemented FAISS vector similarity search in Python to perform semantic matching between resume skills and job) Tj T* 8 0 Td (requirements with high relevance accuracy.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 182.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Designed a modular Python AI workflow orchestrating resume parsing, LLM-based skill extraction, vector similarity search,) Tj T* 8 0 Td (and ATS scoring through a FastAPI backend.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 176.8 cm
+Q
+q
+1 0 0 1 58.8 163.8 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F2 9 Tf 0 0 0 rg (An Enhanced U-Net Model for Efficient Pomegranate Fruit Segmentation) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf (Python, TensorFlow, OpenCV, Slicer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 135.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Developed a Python-based enhanced U-Net deep learning model with high segmentation accuracy for pomegranate) Tj T* 8 0 Td (fruit disease detection from real-world images.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 107.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Leveraged Python image processing libraries \(OpenCV, TensorFlow\) to assess fruit quality, detect infections, and classify) Tj T* 8 0 Td (diseases across 5+ categories, enabling precise disease identification for agricultural applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 58.8 79.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 12 17 Tm /F1 9 Tf 13 TL -8 0 Td (\177 Utilized Python scripting with Slicer software to manually segment 300+ training images, creating accurate datasets that) Tj T* 8 0 Td (improved model performance and reliability.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000120 00000 n 
+0000000186 00000 n 
+0000000409 00000 n 
+0000007212 00000 n 
+0000007263 00000 n 
+0000007370 00000 n 
+0000007482 00000 n 
+0000007597 00000 n 
+0000007788 00000 n 
+0000013299 00000 n 
+0000013321 00000 n 
+0000013507 00000 n 
+0000013710 00000 n 
+0000013899 00000 n 
+trailer
+<<
+/Size 17
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+20685
+%%EOF

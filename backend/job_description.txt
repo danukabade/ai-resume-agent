@@ -1,0 +1,13 @@
+Python Backend Developer
+
+Required Skills:
+Python
+FastAPI
+REST APIs
+SQL
+Docker
+Git
+AWS
+Kubernetes
+Microservices
+CI/CD
